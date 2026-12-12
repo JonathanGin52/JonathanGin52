@@ -1,5 +1,5 @@
 ---
-:player1_board: 33152
+:player1_board: 34359771520
 :player2_board: 270548992
 :peaks:
 - 0
@@ -7,6 +7,6 @@
 - 16
 - 22
 - 29
-- 35
+- 36
 - 42
-:turn: 6
+:turn: 7
