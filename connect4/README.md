@@ -7,7 +7,7 @@ Hey there, if you're here, you're probably interested in how everything works!
     1. [Board representation](#board-representation)
     2. [Connect4 AI](#connect4-ai)
 3. [Contributing](#contributing)
-4. [Acknowledgments](#acknowledgements)
+4. [Acknowledgments](#acknowledgments)
 
 ## GitHub automation
 Whenever an issue with the prefix `connect4` is opened, a [GitHub Actions](https://github.com/features/actions) workflow is automatically triggered. The title of the issue and other metadata is passed to a Ruby script, which then takes the appropriate action based on the content of the issue.
